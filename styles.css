@@ -1,0 +1,135 @@
+  body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#d4eef7;
+  }
+
+  h2{
+    text-align:center;
+    padding:20px 0;
+    margin:0;
+  }
+
+  /* =========  ЧАСТИНА 1 — Новинні 3 колонки (masonry) ========= */
+
+  .news-wrapper{
+    max-width:1000px;
+    margin:0 auto;
+    padding:20px;
+    background:#bfe3f0;
+  }
+
+  .masonry{
+    column-count:3;
+    column-gap:24px;
+  }
+
+  .card{
+    display:inline-block;
+    width:100%;
+    margin:0 0 22px;
+    background:#fff;
+    border-radius:6px;
+    overflow:hidden;
+    break-inside: avoid;
+    box-shadow:0 2px 3px rgba(0,0,0,0.08);
+  }
+
+  .media{
+    background:#bababa;
+    text-align:center;
+    color:#555;
+    font-weight:bold;
+    font-size:15px;
+    line-height:140px;
+    height:140px;
+  }
+
+  .content{
+    padding:14px;
+  }
+
+  .content h4{
+    margin:0 0 6px;
+  }
+
+  /* різні висоти */
+  .h100 .media{ height:100px; line-height:100px; }
+  .h150 .media{ height:150px; line-height:150px; }
+  .h220 .media{ height:220px; line-height:220px; }
+  .h230 .media{ height:230px; line-height:230px; }
+  .h350 .media{ height:350px; line-height:350px; }
+
+  @media(max-width:850px){
+    .masonry{ column-count:2; }
+  }
+
+  @media(max-width:550px){
+    .masonry{ column-count:1; }
+  }
+
+  /* =========  ЧАСТИНА 2 — Чат ========= */
+
+  .chat-wrapper{
+    max-width:1000px;
+    margin:30px auto;
+    padding:30px;
+    background:#fff;
+    border-radius:10px;
+  }
+
+  .message-row{
+    display:flex;
+    align-items:flex-start;
+    margin-bottom:25px;
+  }
+
+  .left{
+    flex-direction:row;
+  }
+
+  .right{
+    flex-direction:row-reverse;
+  }
+
+  .avatar{
+    width:55px;
+    margin:0 14px;
+    text-align:center;
+    font-size:14px;
+    color:#333;
+  }
+
+  .avatar img{
+    width:55px;
+  }
+
+  .msg-block{
+    max-width:60%;
+  }
+
+  .msg{
+    padding:15px 20px;
+    border-radius:16px;
+    margin-bottom:6px;
+    font-size:15px;
+  }
+
+  .msg-left{
+    background:#f7bec6; /* рожевий */
+  }
+
+  .msg-right{
+    background:#b7d8e8; /* голубий */
+  }
+
+  .time{
+    font-size:13px;
+    color:#555;
+    text-align:left;
+  }
+
+  .right .time{
+    text-align:right;
+  }
+
